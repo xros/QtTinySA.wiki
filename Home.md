@@ -4,7 +4,7 @@ Maintained by [Songhua Liu](https://github.com/xros)
 
 How to build?
 
-For macOS 
+For macOS <https://github.com/xros/QtTinySA/wiki/Making-apps-for-MacOS>
 
 For others, not yet!
 
